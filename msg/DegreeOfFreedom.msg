@@ -1,0 +1,2 @@
+semantic_digital_twin_msgs/PrefixedName name
+semantic_digital_twin_msgs/DegreeOfFreedomState state

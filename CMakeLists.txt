@@ -6,7 +6,6 @@ find_package(rosidl_default_generators REQUIRED)
 find_package(std_msgs REQUIRED)
 
 set(MSG_FILES
-  msg/DegreeOfFreedom.msg
   msg/DegreeOfFreedomState.msg
   msg/PrefixedName.msg
   msg/WorldModel.msg

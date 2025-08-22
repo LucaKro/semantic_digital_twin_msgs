@@ -1,3 +1,4 @@
+semantic_digital_twin_msgs/PrefixedName name
 float64 position
 float64 velocity
 float64 acceleration

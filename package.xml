@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <package format="3">
   <name>semantic_digital_twin_msgs</name>
-  <version>0.1.0</version>
+  <version>0.1.1</version>
   <description>Messages for a semantic digital twin world snapshot.</description>
 
   <maintainer email="krohm@uni-bremen.de">You</maintainer>
